@@ -1,0 +1,69 @@
+# =========================
+# Node modules
+# =========================
+node_modules/
+
+# =========================
+# Build output
+# =========================
+dist/
+build/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Cache & temp files
+# =========================
+.cache/
+.tmp/
+.temp/
+.eslintcache
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Optional (testing/coverage)
+# =========================
+coverage/
+nyc_output/
+
+# =========================
+# PM2 / process manager
+# =========================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+# Misc
+# =========================
+*.tgz
